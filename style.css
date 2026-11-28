@@ -3,7 +3,7 @@
     font-family: sans-serif;
 }
 .d1{
-    background-color: rgb(240, 240, 240);
+    background-color: rgb(243, 243, 243);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -39,7 +39,61 @@
     color: white;
     background-color: #38BFF2;
 }
-
+.d5{
+    display: flex;
+    align-items: start;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+}
+.d5 h1{
+    font-size: 46px;
+}
+.img2{
+    background-image: url(./photo_2026-11-28_20-44-18.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-bottom: 1px solid gray;
+   
+    
+}
+.red{
+    color: red;
+}
+.d6{
+    width: 670px;
+}
+.hr{
+    width: 400px;
+}
+.btn2{
+    background-color: #F15525;
+    border: none;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    border-radius: 50px;
+}
+.btn3{
+    background-image: url(./photo_2026-11-28_20-44-18.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 60px;
+    height: 50px;
+    margin: auto;
+    text-align: center;
+  
+    border-bottom-left-radius: 100%;
+    border-bottom-right-radius: 100%;
+    border: 1px solid gray;
+    margin-top: -2px; 
+     border-top: 5px solid white;
+}
+.h1{
+    text-align: center;
+}
 @media (max-width: 500px) {
     .d2{
         display: none;
@@ -50,4 +104,37 @@
     .img1{
         display: inline;
     }
+
+    .d5{
+        flex-direction: column;
+        width: 100%;
+    }
+    .d5 p{
+        width: 100%;
+        text-align: center;
+    }
+    .d6{
+        width: 100%;
+    }
+    .hr{
+        width: 370px;
+        margin: 10px;
+    }
+    .img3{
+        width: 80%;
+        margin: auto;
+    }
+    .d5 h1{
+       
+        font-size: 24px;
+        padding: 10px 20px;
+        text-align: center;
+    }
+    .btn2{
+        text-align: center;
+        width: 95%;
+        margin: auto;
+        padding: 20px 105px;
+    }
+    
 }
