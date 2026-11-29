@@ -168,6 +168,19 @@
     text-align: center;
     margin: auto;
 }
+.dv6{
+    max-width: 1150px;
+    margin: auto;
+    text-align: center;
+    position: relative;
+    top: 250px;
+    color: white;
+}
+.dv5{
+    max-width: 1150px;
+    margin: auto;
+    text-align: center;
+}
 .dv2{
     display: flex;
     max-width: 900px;
@@ -179,14 +192,139 @@ gap: 20px;
     align-items: center;
     gap: 22px;
 }
+.h6{
+    font-size: 77px;
+    color:#38BFF2;
+}
+.dv8{
+    width: 300px;
+    border-right: 2px solid #ebebeb;
+    padding: 0px 30px;
+}
+.dv9{
+    border: none;
+    
+}
+
+.dv7{
+    background-image: url(./photo_2026-11-28_20-44-18.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+.dc1{
+    display: flex;
+    align-items: center;
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px 0px;
+   border-radius: 40px;
+   justify-content: space-between;
+    border: 2px solid rgb(241, 241, 241);
+}
+.dc2{
+    width: 450px;
+    border-radius: 100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 2px solid rgb(231,241,241);
+    padding: 10px  20px;
+}
+ .btn4{
+         background-color: #F15525;
+    border: none;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    border-radius: 50px;
+    }
+    .img6{
+        background-color: #EAF2F5;
+        padding: 25px 30px;
+        border-radius: 30px;
+    }
+    .dc3{
+         background-color: #EAF2F5;
+        padding: 60px 90px;
+        border-radius: 30px;
+        width: 600px;
+    }
+    .dc4{
+        display: flex;
+        justify-content: space-between;
+        max-width: 1150px;
+        margin: auto;
+    }
+    .dc5{
+        flex-direction: row-reverse;
+    }
+    .img7{
+        padding: 40px 60px;
+    }
 @media (max-width: 500px) {
     .d2{
         display: none;
+    }
+    .dc4{
+        width: 100%;
+        flex-direction: column;
+        
+    }
+    .dc3{
+        width: 92%;
+        padding: 10px;
+    }
+    .img6{
+        width: 330px;
+        margin-bottom: 25px;
+    }
+    .img7{
+         width: 330px;
+        margin-bottom: 25px;
+        padding: 28px;
+    }
+    .dc1{
+        flex-direction: column;
+    }
+   
+    .dv8{
+        border: none;
+        padding: 30px 0px 30px;
+        border-bottom: 2px solid rgb(241,241,241);
+    }
+    .dc2{
+        flex-direction: column;
+        width: 89%;
+    }
+    .btn4{
+         background-color: #F15525;
+    border: none;
+    padding: 30px 90px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    border-radius: 50px;
+    }
+    .dc2{
+        border-radius: 40px;
+        text-align: center;
     }
     .h4{
         width: 90%;
         margin: auto;
         text-align: center;
+    }
+    .img5{
+        width: 100%;
+    }
+    .dv6{
+        position: absolute;
+        left: 120px;
+        top: 3180px;
     }
     .fo1{
         width: 150px;
