@@ -140,9 +140,85 @@
 .dd7{
     background-color: #AF93FF;
 }
+.h3{
+    width:400px;margin: auto;
+}
+.fo1{
+    width: 230px;
+    background-color: #EAF2F5;
+    border-radius: 30px;
+    text-align: center;
+    padding: 0px 20px;
+}
+.dv1{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1150px;
+    margin: auto;
+    flex-wrap: wrap;
+   gap: 15px;
+    align-items: center;
+}
+.dv3{
+    display: flex;
+    gap: 20px;
+}
+.h5{
+    width: 650px;
+    text-align: center;
+    margin: auto;
+}
+.dv2{
+    display: flex;
+    max-width: 900px;
+    margin: auto;
+gap: 20px;
+}
+.dv4{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
 @media (max-width: 500px) {
     .d2{
         display: none;
+    }
+    .h4{
+        width: 90%;
+        margin: auto;
+        text-align: center;
+    }
+    .fo1{
+        width: 150px;
+        
+    }
+    .dv2{
+        flex-direction: column;
+    }
+    .dv1{
+        flex-wrap: nowrap;
+        width: 100%;
+        flex-direction: column;
+        gap: 5px;
+        
+    }
+    .fo2{
+        width: 90%;
+    }
+    .fo3{
+        display: flex;
+        align-items: center;
+        text-align: start;
+        gap: 10px;
+        padding: 0px 20px;
+    }
+    .dv3{
+        gap: 5px;
+    }
+    .dv4{
+        display: flex;
+      gap: 5px;
+        align-items: center;
     }
     .img4{
         display: none;
@@ -151,9 +227,13 @@
         width: 100%;
     
     }
-    .dd{
-        
-    }
+   .h1{
+    font-size: 30px;
+   }
+  .h3{
+    width: 100%;
+  }
+   
     .dd1{
         padding: 15px 60px;
         margin-left: 15px;
