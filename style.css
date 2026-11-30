@@ -264,9 +264,125 @@ gap: 20px;
     .img7{
         padding: 40px 60px;
     }
+    .dc6{
+        display: flex;
+        align-items: center;
+        max-width: 1150px;
+        margin: auto;
+       gap: 30px;
+       
+    }
+    .dc7{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .dc8{
+        width: 650px;
+    }
+    th{
+        padding: 10px 60px 10px 10px;
+        
+        text-align: start;
+    }
+    td{
+        padding: 15px 180px 15px 15px;
+        border-collapse: collapse;
+    }
+    table{
+        max-width: 1150px;
+        margin: auto;
+        border-collapse: collapse;
+    }
+    .tr{
+        background-color: #c9c9c955;
+        border-collapse: collapse;
+        border-radius: 50px;
+    }
+    .p2{
+        color: gray;
+        max-width: 1100px;
+        margin: auto;
+        padding: 15px;
+    }
+    .dc10{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .p3{
+        width: 550px;
+    }
+    .dg1{
+        background-color: #EAF2F5;
+        max-width: 1070px;
+        margin: auto;
+        padding: 40px 40px;
+        border-radius: 30px;
+    }
+    .end1{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: gray;
+    }
+    .end2{
+        display: flex;
+        align-items: start;
+        max-width: 1150px;
+        margin: auto;
+        justify-content: space-between;
+        color: gray;
+    }
+    .foot1{
+        max-width: 1150px;
+        margin: auto;
+        justify-content: space-between;
+        display: flex;
+        color: gray;
+    }
+    .hr2{
+        max-width: 1150px;
+        margin: auto;
+    }
 @media (max-width: 500px) {
     .d2{
         display: none;
+    }
+    .end2{
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        width: 50%;
+        margin: auto;
+        align-items: center;
+        gap: 20px;
+    }
+    .red1{
+        color: red;
+    }
+    .dc10{
+        flex-direction: column;
+        gap: 20px;
+        padding: 2px;
+    }
+    .end1{
+        text-align: start;
+    }
+    .foot1{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    .p3{
+        width: 98%;
+        text-align: center;
+    }
+    .dc9{
+        display: none;
+    }
+    td{
+        padding: 15px 60px 15px 15px;
     }
     .dc4{
         width: 100%;
@@ -274,8 +390,17 @@ gap: 20px;
         
     }
     .dc3{
-        width: 92%;
+        width: 95%;
         padding: 10px;
+    }
+    .dc6{
+        flex-direction: column;
+        width: 100%;
+    }
+    .dc7{
+        width: 95%;
+        flex-direction: column;
+        text-align: center;
     }
     .img6{
         width: 330px;
